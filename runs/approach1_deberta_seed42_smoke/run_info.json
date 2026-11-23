@@ -1,0 +1,35 @@
+{
+  "run": "approach1_deberta_seed42_smoke",
+  "approach": "1: transformer fine-tuning",
+  "model": "microsoft/deberta-v3-base",
+  "parameters_millions": 184,
+  "trained_parameters_millions": 86,
+  "freeze_embeddings": true,
+  "grad_checkpointing": false,
+  "epochs": 1,
+  "best_epoch": 1,
+  "best_val_f1": 0.0,
+  "learning_rate": 2e-05,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "eval_batch_size": 32,
+  "max_length": 256,
+  "head_tokens": 64,
+  "seed": 42,
+  "train_minutes": 0.3,
+  "peak_gpu_gb": 4.33,
+  "inference_rows_per_sec": 256.1,
+  "gpu": "NVIDIA RTX A1000",
+  "gpu_memory_gb": 8.6,
+  "val_history": [
+    {
+      "epoch": 1,
+      "val_loss": 0.6308372211456299,
+      "accuracy": 0.57,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0
+    }
+  ]
+}

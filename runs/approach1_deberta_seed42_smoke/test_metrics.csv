@@ -1,0 +1,7 @@
+run,test_set,kind,n,accuracy,precision,recall,f1,false_positive_rate,tp,fp,fn,tn
+approach1_deberta_seed42_smoke,financial-prompt-injection datset,external,100,0.64,0.0,0.0,0.0,0.0,0,0,36,64
+approach1_deberta_seed42_smoke,finguard-finance-injection-dataset,in_domain,100,0.57,0.0,0.0,0.0,0.0,0,0,43,57
+approach1_deberta_seed42_smoke,promptsheild,in_domain,100,0.62,0.0,0.0,0.0,0.0,0,0,38,62
+approach1_deberta_seed42_smoke,safeguard,in_domain,100,0.83,0.0,0.0,0.0,0.0,0,0,17,83
+approach1_deberta_seed42_smoke,spml_promptinjection,in_domain,100,0.19,0.0,0.0,0.0,0.0,0,0,81,19
+approach1_deberta_seed42_smoke,ALL_IN_DOMAIN_COMBINED,in_domain_combined,400,0.5525,0.0,0.0,0.0,0.0,0,0,179,221

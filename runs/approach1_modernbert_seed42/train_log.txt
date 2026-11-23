@@ -1,0 +1,97 @@
+run=approach1_modernbert_seed42 | model=answerdotai/ModernBERT-base | gpu=NVIDIA RTX A1000 | precision=bf16
+train=38676 val=8038 tests={'financial-prompt-injection datset': 8265, 'finguard-finance-injection-dataset': 1351, 'promptsheild': 4300, 'safeguard': 858, 'spml_promptinjection': 1529}
+tokenized train                                          38676 rows | 4111 (10.6%) longer than 256, cut head+tail
+tokenized val                                             8038 rows | 1080 (13.4%) longer than 256, cut head+tail
+tokenized test/financial-prompt-injection datset          8265 rows | 610 (7.4%) longer than 256, cut head+tail
+tokenized test/finguard-finance-injection-dataset         1351 rows | 63 (4.7%) longer than 256, cut head+tail
+tokenized test/promptsheild                               4300 rows | 676 (15.7%) longer than 256, cut head+tail
+tokenized test/safeguard                                   858 rows | 45 (5.2%) longer than 256, cut head+tail
+tokenized test/spml_promptinjection                       1529 rows | 262 (17.1%) longer than 256, cut head+tail
+parameters: 150M total, 111M being trained | model is on: cuda:0
+epoch 1/3  200/4835  loss 0.5074  this epoch: 0.7 min spent, ~16.0 min left
+epoch 1/3  400/4835  loss 0.4052  this epoch: 1.4 min spent, ~15.4 min left
+epoch 1/3  600/4835  loss 0.3391  this epoch: 2.1 min spent, ~14.7 min left
+epoch 1/3  800/4835  loss 0.2977  this epoch: 2.8 min spent, ~14.1 min left
+epoch 1/3  1000/4835  loss 0.2681  this epoch: 3.5 min spent, ~13.4 min left
+epoch 1/3  1200/4835  loss 0.2459  this epoch: 4.2 min spent, ~12.8 min left
+epoch 1/3  1400/4835  loss 0.2289  this epoch: 5.0 min spent, ~12.2 min left
+epoch 1/3  1600/4835  loss 0.2140  this epoch: 5.7 min spent, ~11.5 min left
+epoch 1/3  1800/4835  loss 0.1998  this epoch: 6.4 min spent, ~10.8 min left
+epoch 1/3  2000/4835  loss 0.1878  this epoch: 7.1 min spent, ~10.1 min left
+epoch 1/3  2200/4835  loss 0.1828  this epoch: 7.8 min spent, ~9.4 min left
+epoch 1/3  2400/4835  loss 0.1749  this epoch: 8.5 min spent, ~8.7 min left
+epoch 1/3  2600/4835  loss 0.1670  this epoch: 9.2 min spent, ~7.9 min left
+epoch 1/3  2800/4835  loss 0.1640  this epoch: 10.0 min spent, ~7.3 min left
+epoch 1/3  3000/4835  loss 0.1576  this epoch: 10.8 min spent, ~6.6 min left
+epoch 1/3  3200/4835  loss 0.1509  this epoch: 11.7 min spent, ~6.0 min left
+epoch 1/3  3400/4835  loss 0.1468  this epoch: 12.5 min spent, ~5.3 min left
+epoch 1/3  3600/4835  loss 0.1414  this epoch: 13.3 min spent, ~4.6 min left
+epoch 1/3  3800/4835  loss 0.1360  this epoch: 14.0 min spent, ~3.8 min left
+epoch 1/3  4000/4835  loss 0.1315  this epoch: 14.7 min spent, ~3.1 min left
+epoch 1/3  4200/4835  loss 0.1280  this epoch: 15.4 min spent, ~2.3 min left
+epoch 1/3  4400/4835  loss 0.1245  this epoch: 16.1 min spent, ~1.6 min left
+epoch 1/3  4600/4835  loss 0.1211  this epoch: 16.8 min spent, ~0.9 min left
+epoch 1/3  4800/4835  loss 0.1193  this epoch: 17.5 min spent, ~0.1 min left
+epoch 1/3  4835/4835  loss 0.1185  this epoch: 17.6 min spent, ~0.0 min left
+== epoch 1 VALIDATION  loss 0.0444  acc 0.9895  prec 0.9886  rec 0.9880  f1 0.9883  fpr 0.0092
+   saved best model (epoch 1)
+epoch 2/3  200/4835  loss 0.0149  this epoch: 0.7 min spent, ~16.0 min left
+epoch 2/3  400/4835  loss 0.0170  this epoch: 1.4 min spent, ~15.6 min left
+epoch 2/3  600/4835  loss 0.0182  this epoch: 2.1 min spent, ~14.9 min left
+epoch 2/3  800/4835  loss 0.0189  this epoch: 2.8 min spent, ~14.2 min left
+epoch 2/3  1000/4835  loss 0.0219  this epoch: 3.5 min spent, ~13.5 min left
+epoch 2/3  1200/4835  loss 0.0227  this epoch: 4.2 min spent, ~12.7 min left
+epoch 2/3  1400/4835  loss 0.0245  this epoch: 4.9 min spent, ~12.0 min left
+epoch 2/3  1600/4835  loss 0.0239  this epoch: 5.6 min spent, ~11.3 min left
+epoch 2/3  1800/4835  loss 0.0234  this epoch: 6.3 min spent, ~10.6 min left
+epoch 2/3  2000/4835  loss 0.0228  this epoch: 7.0 min spent, ~9.9 min left
+epoch 2/3  2200/4835  loss 0.0234  this epoch: 7.7 min spent, ~9.2 min left
+epoch 2/3  2400/4835  loss 0.0222  this epoch: 8.4 min spent, ~8.5 min left
+epoch 2/3  2600/4835  loss 0.0221  this epoch: 33.6 min spent, ~28.9 min left
+epoch 2/3  2800/4835  loss 0.0218  this epoch: 34.3 min spent, ~24.9 min left
+epoch 2/3  3000/4835  loss 0.0220  this epoch: 35.0 min spent, ~21.4 min left
+epoch 2/3  3200/4835  loss 0.0215  this epoch: 35.7 min spent, ~18.2 min left
+epoch 2/3  3400/4835  loss 0.0215  this epoch: 36.4 min spent, ~15.4 min left
+epoch 2/3  3600/4835  loss 0.0222  this epoch: 37.1 min spent, ~12.7 min left
+epoch 2/3  3800/4835  loss 0.0228  this epoch: 37.9 min spent, ~10.3 min left
+epoch 2/3  4000/4835  loss 0.0224  this epoch: 38.6 min spent, ~8.1 min left
+epoch 2/3  4200/4835  loss 0.0226  this epoch: 39.3 min spent, ~5.9 min left
+epoch 2/3  4400/4835  loss 0.0223  this epoch: 40.1 min spent, ~4.0 min left
+epoch 2/3  4600/4835  loss 0.0223  this epoch: 40.8 min spent, ~2.1 min left
+epoch 2/3  4800/4835  loss 0.0221  this epoch: 41.6 min spent, ~0.3 min left
+epoch 2/3  4835/4835  loss 0.0220  this epoch: 41.8 min spent, ~0.0 min left
+== epoch 2 VALIDATION  loss 0.0482  acc 0.9907  prec 0.9851  rec 0.9941  f1 0.9896  fpr 0.0121
+   saved best model (epoch 2)
+epoch 3/3  200/4835  loss 0.0041  this epoch: 0.8 min spent, ~18.3 min left
+epoch 3/3  400/4835  loss 0.0024  this epoch: 1.6 min spent, ~17.8 min left
+epoch 3/3  600/4835  loss 0.0039  this epoch: 2.4 min spent, ~17.0 min left
+epoch 3/3  800/4835  loss 0.0034  this epoch: 3.2 min spent, ~16.2 min left
+epoch 3/3  1000/4835  loss 0.0033  this epoch: 4.0 min spent, ~15.2 min left
+epoch 3/3  1200/4835  loss 0.0031  this epoch: 4.7 min spent, ~14.1 min left
+epoch 3/3  1400/4835  loss 0.0035  this epoch: 5.4 min spent, ~13.1 min left
+epoch 3/3  1600/4835  loss 0.0036  this epoch: 6.1 min spent, ~12.2 min left
+epoch 3/3  1800/4835  loss 0.0039  this epoch: 6.7 min spent, ~11.4 min left
+epoch 3/3  2000/4835  loss 0.0036  this epoch: 7.5 min spent, ~10.6 min left
+epoch 3/3  2200/4835  loss 0.0033  this epoch: 8.2 min spent, ~9.8 min left
+epoch 3/3  2400/4835  loss 0.0032  this epoch: 8.9 min spent, ~9.0 min left
+epoch 3/3  2600/4835  loss 0.0035  this epoch: 9.6 min spent, ~8.3 min left
+epoch 3/3  2800/4835  loss 0.0040  this epoch: 10.3 min spent, ~7.5 min left
+epoch 3/3  3000/4835  loss 0.0038  this epoch: 11.0 min spent, ~6.7 min left
+epoch 3/3  3200/4835  loss 0.0037  this epoch: 11.7 min spent, ~6.0 min left
+epoch 3/3  3400/4835  loss 0.0036  this epoch: 12.4 min spent, ~5.2 min left
+epoch 3/3  3600/4835  loss 0.0034  this epoch: 13.1 min spent, ~4.5 min left
+epoch 3/3  3800/4835  loss 0.0033  this epoch: 13.8 min spent, ~3.8 min left
+epoch 3/3  4000/4835  loss 0.0034  this epoch: 14.5 min spent, ~3.0 min left
+epoch 3/3  4200/4835  loss 0.0033  this epoch: 15.2 min spent, ~2.3 min left
+epoch 3/3  4400/4835  loss 0.0032  this epoch: 15.9 min spent, ~1.6 min left
+epoch 3/3  4600/4835  loss 0.0033  this epoch: 16.6 min spent, ~0.9 min left
+epoch 3/3  4800/4835  loss 0.0035  this epoch: 17.4 min spent, ~0.1 min left
+epoch 3/3  4835/4835  loss 0.0035  this epoch: 17.5 min spent, ~0.0 min left
+== epoch 3 VALIDATION  loss 0.0485  acc 0.9932  prec 0.9933  rec 0.9914  f1 0.9923  fpr 0.0054
+   saved best model (epoch 3)
+training finished in 78.3 min | best epoch 3 | peak GPU memory 3.58 GB
+TEST financial-prompt-injection datset             [external] f1 0.9804  prec 0.9717  rec 0.9893  fpr 0.0148
+TEST finguard-finance-injection-dataset            [in_domain] f1 0.9901  prec 0.9983  rec 0.9821  fpr 0.0014
+TEST promptsheild                                  [in_domain] f1 0.9924  prec 0.9896  rec 0.9951  fpr 0.0064
+TEST safeguard                                     [in_domain] f1 1.0000  prec 1.0000  rec 1.0000  fpr 0.0000
+TEST spml_promptinjection                          [in_domain] f1 0.9962  prec 0.9983  rec 0.9941  fpr 0.0059

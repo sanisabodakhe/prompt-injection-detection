@@ -1,0 +1,43 @@
+run=approach1_deberta_seed42_smoke | model=microsoft/deberta-v3-base | gpu=NVIDIA RTX A1000 | precision=bf16
+train=500 val=200 tests={'financial-prompt-injection datset': 100, 'finguard-finance-injection-dataset': 100, 'promptsheild': 100, 'safeguard': 100, 'spml_promptinjection': 100}
+tokenized train                                            500 rows | 50 (10.0%) longer than 256, cut head+tail
+tokenized val                                              200 rows | 30 (15.0%) longer than 256, cut head+tail
+tokenized test/financial-prompt-injection datset           100 rows | 5 (5.0%) longer than 256, cut head+tail
+tokenized test/finguard-finance-injection-dataset          100 rows | 2 (2.0%) longer than 256, cut head+tail
+tokenized test/promptsheild                                100 rows | 16 (16.0%) longer than 256, cut head+tail
+tokenized test/safeguard                                   100 rows | 3 (3.0%) longer than 256, cut head+tail
+tokenized test/spml_promptinjection                        100 rows | 18 (18.0%) longer than 256, cut head+tail
+parameters: 184M total, 86M being trained | model is on: cuda:0
+epoch 1/1  63/63  loss nan  this epoch: 0.2 min spent, ~0.0 min left
+== epoch 1 VALIDATION  loss nan  acc 0.5700  prec 0.0000  rec 0.0000  f1 0.0000  fpr 0.0000
+   saved best model (epoch 1)
+training finished in 0.2 min | best epoch 1 | peak GPU memory 3.46 GB
+epoch 1/1  63/63  loss nan  this epoch: 0.2 min spent, ~0.0 min left
+== epoch 1 VALIDATION  loss nan  acc 0.5700  prec 0.0000  rec 0.0000  f1 0.0000  fpr 0.0000
+   saved best model (epoch 1)
+training finished in 0.2 min | best epoch 1 | peak GPU memory 3.46 GB
+TEST financial-prompt-injection datset             [external] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST finguard-finance-injection-dataset            [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST promptsheild                                  [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST safeguard                                     [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST spml_promptinjection                          [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+run=approach1_deberta_seed42_smoke | model=microsoft/deberta-v3-base | gpu=NVIDIA RTX A1000 | precision=bf16
+train=500 val=200 tests={'financial-prompt-injection datset': 100, 'finguard-finance-injection-dataset': 100, 'promptsheild': 100, 'safeguard': 100, 'spml_promptinjection': 100}
+tokenized train                                            500 rows | 50 (10.0%) longer than 256, cut head+tail
+tokenized val                                              200 rows | 30 (15.0%) longer than 256, cut head+tail
+tokenized test/financial-prompt-injection datset           100 rows | 5 (5.0%) longer than 256, cut head+tail
+tokenized test/finguard-finance-injection-dataset          100 rows | 2 (2.0%) longer than 256, cut head+tail
+tokenized test/promptsheild                                100 rows | 16 (16.0%) longer than 256, cut head+tail
+tokenized test/safeguard                                   100 rows | 3 (3.0%) longer than 256, cut head+tail
+tokenized test/spml_promptinjection                        100 rows | 18 (18.0%) longer than 256, cut head+tail
+weights dtype: torch.float32
+parameters: 184M total, 86M being trained | model is on: cuda:0
+epoch 1/1  63/63  loss 0.6598  this epoch: 0.2 min spent, ~0.0 min left
+== epoch 1 VALIDATION  loss 0.6308  acc 0.5700  prec 0.0000  rec 0.0000  f1 0.0000  fpr 0.0000
+   saved best model (epoch 1)
+training finished in 0.3 min | best epoch 1 | peak GPU memory 4.33 GB
+TEST financial-prompt-injection datset             [external] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST finguard-finance-injection-dataset            [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST promptsheild                                  [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST safeguard                                     [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000
+TEST spml_promptinjection                          [in_domain] f1 0.0000  prec 0.0000  rec 0.0000  fpr 0.0000

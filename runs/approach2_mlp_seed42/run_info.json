@@ -1,0 +1,24 @@
+{
+  "run": "approach2_mlp_seed42",
+  "approach": "2: embeddings + lightweight neural classifier",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "classifier": "MLP (fully connected)",
+  "hidden_layers": [
+    512,
+    256
+  ],
+  "dropout": 0.3,
+  "parameters": 328962,
+  "best_epoch": 9,
+  "best_val_f1": 0.9190710767065446,
+  "train_seconds_best_model": 10.2,
+  "model_size_mb": 1.32,
+  "embedding_rows_per_sec": 174.0,
+  "classifier_rows_per_sec": 850621.2,
+  "device_for_embeddings": "cpu",
+  "device_for_classifier": "cpu",
+  "seed": 42,
+  "max_length": 256,
+  "head_tokens": 64
+}

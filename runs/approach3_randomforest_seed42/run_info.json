@@ -1,0 +1,21 @@
+{
+  "run": "approach3_randomforest_seed42",
+  "approach": "3: embeddings + classical ML",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "classifier": "RandomForestClassifier",
+  "n_trees": 300,
+  "best_params": {
+    "max_depth": 30,
+    "min_samples_leaf": 3
+  },
+  "best_val_f1": 0.8219395866454691,
+  "train_seconds_best_model": 9.9,
+  "model_size_mb": 28.9,
+  "embedding_rows_per_sec": 178.0,
+  "classifier_rows_per_sec": 47262.7,
+  "device_for_embeddings": "cpu",
+  "seed": 42,
+  "max_length": 256,
+  "head_tokens": 64
+}

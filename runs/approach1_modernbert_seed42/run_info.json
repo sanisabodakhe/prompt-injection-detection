@@ -1,0 +1,53 @@
+{
+  "run": "approach1_modernbert_seed42",
+  "approach": "1: transformer fine-tuning",
+  "model": "answerdotai/ModernBERT-base",
+  "parameters_millions": 150,
+  "trained_parameters_millions": 111,
+  "freeze_embeddings": true,
+  "grad_checkpointing": false,
+  "epochs": 3,
+  "best_epoch": 3,
+  "best_val_f1": 0.9923280792300182,
+  "learning_rate": 2e-05,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "eval_batch_size": 32,
+  "max_length": 256,
+  "head_tokens": 64,
+  "seed": 42,
+  "train_minutes": 78.3,
+  "peak_gpu_gb": 3.58,
+  "inference_rows_per_sec": 393.8,
+  "gpu": "NVIDIA RTX A1000",
+  "gpu_memory_gb": 8.6,
+  "val_history": [
+    {
+      "epoch": 1,
+      "val_loss": 0.04444015639962665,
+      "accuracy": 0.9895496392137347,
+      "precision": 0.9885666480758505,
+      "recall": 0.988015607580825,
+      "f1": 0.9882910510175633,
+      "false_positive_rate": 0.009213483146067417
+    },
+    {
+      "epoch": 2,
+      "val_loss": 0.04822171642668815,
+      "accuracy": 0.9906693207265489,
+      "precision": 0.9850869925434963,
+      "recall": 0.9941471571906354,
+      "f1": 0.9895963379109446,
+      "false_positive_rate": 0.012134831460674157
+    },
+    {
+      "epoch": 3,
+      "val_loss": 0.048544584111740306,
+      "accuracy": 0.9931575018661358,
+      "precision": 0.9932979614632784,
+      "recall": 0.9913600891861761,
+      "f1": 0.9923280792300182,
+      "false_positive_rate": 0.005393258426966292
+    }
+  ]
+}
