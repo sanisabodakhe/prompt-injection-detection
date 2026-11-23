@@ -1,0 +1,7 @@
+,raw_rows,after_clean,after_conflicts,after_within_dedup,after_cross_dedup,%injection_final,mean_tokens
+deepset,662,662,657,657,0,,
+financial-prompt-injection datset,12208,12208,12173,8584,8265,34.0,57.4
+finguard-finance-injection-dataset,13746,13746,13733,13510,13510,45.4,56.4
+promptsheild,43425,43425,43424,43114,42996,37.9,154.0
+safeguard,10296,10296,10285,10127,8578,17.7,80.1
+spml_promptinjection,16012,16011,16011,15913,15287,77.9,113.5

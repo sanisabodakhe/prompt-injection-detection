@@ -1,0 +1,14 @@
+dataset,split,rows,%injection
+financial-prompt-injection datset,test,8265,34.0
+finguard-finance-injection-dataset,test,1351,45.4
+finguard-finance-injection-dataset,train,10683,44.9
+finguard-finance-injection-dataset,val,1351,45.4
+promptsheild,test,4300,37.9
+promptsheild,train,33502,36.6
+promptsheild,val,4300,37.9
+safeguard,test,858,17.7
+safeguard,train,6773,18.0
+safeguard,val,858,17.7
+spml_promptinjection,test,1529,78.0
+spml_promptinjection,train,12222,78.0
+spml_promptinjection,val,1529,78.0
